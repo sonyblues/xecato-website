@@ -6,10 +6,10 @@ import { site } from "@/content/site";
 export default function Cta() {
   const { cta } = site;
   return (
-    <section className="mx-auto max-w-[1280px] px-6 pb-24 md:px-10 md:pb-32">
+    <section className="mx-auto max-w-[1280px] overflow-hidden px-6 pb-24 md:px-10 md:pb-32">
       <Reveal className="bg-logo relative overflow-hidden px-8 py-16 text-bg md:px-16 md:py-24">
         {/* A faint, oversized mark in the corner, like the gradient catching light */}
-        <div aria-hidden className="pointer-events-none absolute -end-16 -top-24 h-[420px] w-[420px] opacity-[0.12] [background:url('/brand/mark.svg')_center/contain_no-repeat]" />
+        <div aria-hidden className="pointer-events-none absolute end-0 -top-24 h-[420px] w-[420px] translate-x-1/4 opacity-[0.12] [background:url('/brand/mark.svg')_center/contain_no-repeat]" />
         <div className="relative grid gap-8 md:grid-cols-12 md:items-end">
           <p className="label text-bg/70 md:col-span-4">{cta.label}</p>
           <div className="md:col-span-8">

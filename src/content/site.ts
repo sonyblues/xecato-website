@@ -19,6 +19,8 @@ export const site = {
     sub: "Architectural, façade and landscape lighting for developers, architects and consultants across the Gulf.",
     cta: "View Projects",
     image: { src: "/images/hero.jpg", alt: "Illuminated towers reflected in still water at night" },
+    // Optional looping hero video (muted). Add a file to public/video and set the path here.
+    video: null as string | null,
   },
 
   solutions: {
@@ -163,6 +165,75 @@ export const site = {
     phone: { label: "Phone & WhatsApp", value: "+971 55 798 9695", href: "tel:+971557989695" },
     email: { label: "Email", value: "sales@xecato.com", href: "mailto:sales@xecato.com" },
     whatsapp: { label: "WhatsApp", href: "https://wa.me/971557989695" },
+  },
+
+  home: {
+    categories: [
+      { title: "Architectural", desc: "Interior and structural light", href: "/solutions#architectural", image: "/images/expertise-architectural.jpg" },
+      { title: "Façade", desc: "Grazing, washing, media façades", href: "/solutions#facade", image: "/images/expertise-facade.jpg" },
+      { title: "Landscape", desc: "Paths, water, planting, public realm", href: "/solutions#landscape", image: "/images/expertise-landscape.jpg" },
+    ],
+    who: {
+      label: "Who we are",
+      headline: "Light is the material we build with.",
+      body: [
+        "XECATO is a lighting solutions company based in Dubai Media City, delivering architectural, façade and landscape lighting for developers, consultants and contractors across the UAE and the Gulf.",
+        "We design, supply and install, so one team is responsible from the first sketch to the final aiming session. Bespoke luminaires where the design asks for them; proven partner brands everywhere else.",
+      ],
+      stats: [
+        { value: 120, suffix: "+", label: "Projects delivered", note: "Façades, interiors and landscapes" },
+        { value: 15, suffix: "", label: "Years of experience", note: "Across the UAE and GCC" },
+        { value: 20, suffix: "+", label: "Landmark clients", note: "Developers, government, hospitality" },
+      ],
+    },
+    featured: {
+      label: "Featured project",
+      name: "Destination Mall, Riyadh",
+      type: "Retail · Interior and façade lighting",
+      desc: "Layered retail lighting with glare control and a warm façade identity, designed, supplied and commissioned by one team.",
+      image: "/images/featured-project.jpg",
+      href: "/projects",
+      placeholder: true,
+    },
+    grid: {
+      label: "Our solutions",
+      headline: "What are you lighting?",
+      sub: "From a villa garden to a tower façade, XECATO plans, supplies and installs the light it needs.",
+      more: { href: "/solutions", label: "All solutions" },
+      items: [
+        { title: "Architectural lighting", desc: "Interior and structural light that reveals form, material and proportion.", chip: "3000 K · CRI 90+", image: "/images/expertise-architectural.jpg", href: "/solutions#architectural" },
+        { title: "Façade lighting", desc: "Grazing, washing and accent systems rated for Gulf heat, dust and salt air.", chip: "IP66 · IK08", image: "/images/expertise-facade.jpg", href: "/solutions#facade" },
+        { title: "Landscape lighting", desc: "Paths, water and planting with low glare and fixtures that disappear by day.", chip: "IP67 · 2700 K", image: "/images/expertise-landscape.jpg", href: "/solutions#landscape" },
+        { title: "Lighting design & calculation", desc: "Concepts, DIALux calculations and visuals prepared for consultant approval.", chip: "DIALux · UAE standards", image: "/images/solution-design.jpg", href: "/solutions#design" },
+        { title: "Smart lighting & controls", desc: "Scenes, schedules and dimming on Lutron, Dynalite, Legrand and DALI.", chip: "DALI · KNX · app", image: "/images/solution-controls.jpg", href: "/solutions#controls" },
+        { title: "Solar lighting", desc: "Standalone luminaires for roads, parks and compounds, with no trenching.", chip: "36 h autonomy · LiFePO4", image: "/images/solution-solar.jpg", href: "/solutions#solar" },
+        { title: "Retrofit & energy upgrades", desc: "LED conversions and control upgrades with the energy case documented first.", chip: "Up to 60% saving", image: "/images/project-02.jpg", href: "/solutions#retrofit" },
+        { title: "Supply & installation", desc: "Fixtures, drivers and controls delivered to programme and installed by certified teams.", chip: "Supply · install · commission", image: "/images/solution-install.jpg", href: "/solutions#installation" },
+        { title: "Maintenance & after-sales", desc: "Cleaning, re-aiming and driver replacement for the life of the installation.", chip: "Scheduled · on call", image: "/images/project-06.jpg", href: "/solutions#maintenance" },
+      ],
+    },
+    philosophy: {
+      label: "Our philosophy",
+      headline: "Light should be felt before it is seen.",
+      sub: "It should not shout from the ceiling. It should shape how a building reads at night and quietly make people want to stay.",
+      items: [
+        { n: "01", title: "Precision", tag: "The craft", desc: "Optics, colour, glare and control, calculated before a single fixture is ordered." },
+        { n: "02", title: "Performance", tag: "The product", desc: "Luminaires we have seen running, rated for the Gulf and backed by our partner brands." },
+        { n: "03", title: "Reliability", tag: "The promise", desc: "One team from brief to handover, and still reachable long after the switch-on." },
+      ],
+    },
+    approach: {
+      label: "How we work",
+      headline: "One team from the first sketch to the final switch-on.",
+      more: { href: "/about", label: "Our approach" },
+      steps: [
+        { n: "01", title: "Lighting design", desc: "Concepts, layouts and lux calculations tuned to how each space is used." },
+        { n: "02", title: "Product selection", desc: "The right fixture for every position, bespoke where needed, samples on request." },
+        { n: "03", title: "Supply and installation", desc: "Fixtures, drivers and controls delivered and installed by certified teams." },
+        { n: "04", title: "Commissioning and aftercare", desc: "Aiming, scenes and levels set on site after dark, then documented and supported." },
+      ],
+    },
+    expert: { label: "Ask an expert", href: "/contact" },
   },
 
   footer: {

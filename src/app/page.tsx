@@ -1,17 +1,21 @@
 import Cta from "@/components/Cta";
-import Expertise from "@/components/Expertise";
 import Hero from "@/components/Hero";
-import Numbers from "@/components/Numbers";
 import Partners from "@/components/Partners";
-import Projects from "@/components/Projects";
+import Approach from "@/components/home/Approach";
+import FeaturedProject from "@/components/home/FeaturedProject";
+import Philosophy from "@/components/home/Philosophy";
+import SolutionsGrid from "@/components/home/SolutionsGrid";
+import WhoWeAre from "@/components/home/WhoWeAre";
 
 export default function Home() {
   return (
     <>
       <Hero />
-      <Expertise />
-      <Projects limit={3} headline="Selected work across the region." />
-      <Numbers />
+      <WhoWeAre />
+      <FeaturedProject />
+      <SolutionsGrid />
+      <Philosophy />
+      <Approach />
       <Partners />
       <Cta />
     </>
