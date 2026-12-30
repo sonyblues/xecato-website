@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Reveal, { LightReveal, Rule } from "./Reveal";
+import { ArrowLink } from "./Section";
 import { site } from "@/content/site";
 
 export default function About() {
@@ -21,10 +22,43 @@ export default function About() {
               </Reveal>
             ))}
           </ul>
+          <Reveal delay={0.4} className="mt-12">
+            <ArrowLink href={about.brochure.href}>{about.brochure.label}</ArrowLink>
+            <p className="mt-3 text-xs text-fg-faint">{about.brochure.note}</p>
+          </Reveal>
         </div>
         <LightReveal delay={0.2} className="relative aspect-[4/5] overflow-hidden bg-bg-elevated md:col-span-4 md:col-start-9">
           <Image src="/images/expertise-facade.jpg" alt="Stone façade grazed by warm light" fill sizes="(min-width: 768px) 33vw, 100vw" className="object-cover" />
         </LightReveal>
+      </div>
+
+      <Rule />
+      <div className="grid gap-8 py-20 md:grid-cols-12 md:py-28">
+        <Reveal className="md:col-span-4">
+          <p className="label">{about.principles.label}</p>
+          <h2 className="mt-4 font-display text-2xl font-300 text-fg md:text-3xl">{about.principles.headline}</h2>
+          <p className="mt-4 max-w-xs text-sm text-fg-muted">{about.principles.sub}</p>
+        </Reveal>
+        <ul className="grid gap-5 sm:grid-cols-2 md:col-span-8">
+          {about.principles.items.map((p, i) => (
+            <Reveal as="li" key={p.title} delay={i * 0.08} className="border border-hairline p-6">
+              <h3 className="font-display text-lg font-500 text-fg">{p.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-fg-muted">{p.desc}</p>
+            </Reveal>
+          ))}
+        </ul>
+      </div>
+
+      <Rule />
+      <div className="grid gap-10 py-20 md:grid-cols-2 md:py-28">
+        <Reveal>
+          <p className="label">Our mission</p>
+          <p className="mt-4 max-w-md font-display text-2xl font-300 leading-snug text-fg md:text-3xl">{about.mission}</p>
+        </Reveal>
+        <Reveal delay={0.1}>
+          <p className="label">Our vision</p>
+          <p className="mt-4 max-w-md font-display text-2xl font-300 leading-snug text-fg md:text-3xl">{about.vision}</p>
+        </Reveal>
       </div>
 
       <Rule />

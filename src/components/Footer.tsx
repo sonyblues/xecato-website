@@ -7,7 +7,7 @@ export default function Footer() {
   const { contact, footer, nav, home } = site;
   const columns = [
     { title: "Solutions", links: home.grid.items.slice(0, 6).map((s) => ({ label: s.title, href: s.href })) },
-    { title: "Company", links: [...nav, { label: "Partners", href: "/about#partners" }] },
+    { title: "Company", links: [...nav, { label: "FAQ", href: "/faq" }] },
     { title: "Locations", links: locations.slice(0, 6).map((l) => ({ label: l.title, href: `/locations/${l.slug}` })) },
   ];
   return (
