@@ -39,5 +39,20 @@ npm run dev
   Turbopack's PostCSS worker. `npm run build:turbopack` is available for other hosts.)
 - Start: `npm start`
 
-The contact form currently confirms locally only; wire `onSubmit` in
-`src/components/Contact.tsx` to a route handler or mail service before relying on it.
+### Contact form email
+
+The form posts to `/api/contact`, which sends the enquiry over SMTP with nodemailer. Set these
+environment variables in Hostinger (app settings > Environment variables), then redeploy:
+
+| Variable       | Example                 |
+| -------------- | ----------------------- |
+| `SMTP_HOST`    | `smtp.hostinger.com`    |
+| `SMTP_PORT`    | `465`                   |
+| `SMTP_USER`    | `sales@xecato.com`      |
+| `SMTP_PASS`    | the mailbox password    |
+| `CONTACT_TO`   | `sales@xecato.com`      |
+| `CONTACT_FROM` | `sales@xecato.com`      |
+
+Until they are set the form shows "The enquiry form is not connected yet" and asks the visitor to
+email instead. The route validates input, drops submissions that fill the hidden honeypot field,
+and limits each IP to five submissions per ten minutes.

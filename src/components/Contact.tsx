@@ -8,26 +8,49 @@ import { site } from "@/content/site";
 const field =
   "w-full border-b border-hairline bg-transparent py-3 text-fg placeholder:text-fg-faint outline-none transition-colors duration-500 focus:border-accent";
 
+type Status = { state: "idle" | "sending" | "sent" | "error"; message?: string };
+
 export default function Contact() {
   const { contact } = site;
   const f = contact.fields;
-  const [sent, setSent] = useState(false);
+  const [status, setStatus] = useState<Status>({ state: "idle" });
 
-  // No backend is wired yet: the form confirms locally. Replace the body of
-  // this handler with a route handler call or a form service when ready.
-  function onSubmit(e: FormEvent<HTMLFormElement>) {
+  async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    setSent(true);
+    const form = e.currentTarget;
+    const data = Object.fromEntries(new FormData(form).entries());
+    setStatus({ state: "sending" });
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+      const json = (await res.json()) as { ok?: boolean; error?: string };
+      if (res.ok && json.ok) {
+        setStatus({ state: "sent" });
+        form.reset();
+      } else {
+        setStatus({ state: "error", message: json.error ?? f.failed });
+      }
+    } catch {
+      setStatus({ state: "error", message: f.failed });
+    }
   }
 
   return (
     <Section id="contact" label={contact.label} headline={contact.headline} aside={contact.sub}>
       <div className="grid gap-16 pb-24 md:grid-cols-12 md:pb-32">
         <Reveal className="md:col-span-7">
-          {sent ? (
-            <p className="font-display text-2xl font-300 text-fg">{f.sent}</p>
+          {status.state === "sent" ? (
+            <div>
+              <p className="font-display text-2xl font-300 text-fg">{f.sent}</p>
+              <button type="button" onClick={() => setStatus({ state: "idle" })} className="label mt-6 text-fg-muted hover:text-accent">
+                {f.another}
+              </button>
+            </div>
           ) : (
-            <form onSubmit={onSubmit} className="grid gap-8 sm:grid-cols-2">
+            <form onSubmit={onSubmit} className="grid gap-8 sm:grid-cols-2" noValidate>
               <label className="block">
                 <span className="label text-fg-faint">{f.name}</span>
                 <input name="name" required autoComplete="name" className={field} />
@@ -35,6 +58,14 @@ export default function Contact() {
               <label className="block">
                 <span className="label text-fg-faint">{f.company}</span>
                 <input name="company" autoComplete="organization" className={field} />
+              </label>
+              <label className="block">
+                <span className="label text-fg-faint">{f.email}</span>
+                <input name="email" type="email" required autoComplete="email" className={field} />
+              </label>
+              <label className="block">
+                <span className="label text-fg-faint">{f.phone}</span>
+                <input name="phone" type="tel" autoComplete="tel" className={field} dir="ltr" />
               </label>
               <label className="block sm:col-span-2">
                 <span className="label text-fg-faint">{f.projectType}</span>
@@ -53,13 +84,26 @@ export default function Contact() {
                 <span className="label text-fg-faint">{f.message}</span>
                 <textarea name="message" rows={4} required className={`${field} resize-none`} />
               </label>
-              <button
-                type="submit"
-                className="group mt-2 inline-flex items-center gap-4 self-start border-b border-accent pb-2 font-display text-sm tracking-[0.22em] text-fg uppercase transition-colors duration-500 hover:text-accent"
-              >
-                {f.submit}
-                <span aria-hidden className="h-px w-8 bg-accent transition-all duration-500 group-hover:w-12" />
-              </button>
+              {/* Honeypot: hidden from people, filled by bots, rejected by the server */}
+              <label className="absolute -start-[9999px] top-0 h-px w-px overflow-hidden" aria-hidden="true">
+                Website
+                <input name="website" tabIndex={-1} autoComplete="off" />
+              </label>
+              <div className="flex flex-col gap-4 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
+                <button
+                  type="submit"
+                  disabled={status.state === "sending"}
+                  className="group inline-flex items-center gap-4 self-start border-b border-accent pb-2 font-display text-sm tracking-[0.22em] text-fg uppercase transition-colors duration-500 hover:text-accent disabled:opacity-50"
+                >
+                  {status.state === "sending" ? f.sending : f.submit}
+                  <span aria-hidden className="line-logo h-px w-8 transition-all duration-500 group-hover:w-12" />
+                </button>
+                {status.state === "error" && (
+                  <p role="alert" className="text-sm text-[#d9a46a]">
+                    {status.message}
+                  </p>
+                )}
+              </div>
             </form>
           )}
         </Reveal>
