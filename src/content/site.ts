@@ -8,6 +8,7 @@ export const site = {
 
   nav: [
     { href: "/solutions", label: "Solutions" },
+    { href: "/sectors", label: "Sectors" },
     { href: "/projects", label: "Projects" },
     { href: "/about", label: "About" },
     { href: "/contact", label: "Contact" },
@@ -26,7 +27,7 @@ export const site = {
   solutions: {
     label: "Solutions",
     headline: "Everything between the first sketch and the last aiming session.",
-    intro: "From consultation and calculation to supply, installation and long-term care, one team carries the lighting of a project end to end.",
+    intro: "Twenty-four lighting solutions, from consultation and calculation to supply, installation and long-term care. One team carries the lighting of a project end to end.",
     items: [
       { n: "01", slug: "consultation", title: "Lighting Consultation", desc: "We read the brief, the drawings and the site, then set a lighting approach that suits the architecture, the budget and the standard it must meet." },
       { n: "02", slug: "design", title: "Lighting Design & Calculation", desc: "Concepts, layouts, lux and uniformity calculations and rendered visualisations, prepared for consultant review and authority approval." },
@@ -169,9 +170,9 @@ export const site = {
 
   home: {
     categories: [
-      { title: "Architectural", desc: "Interior and structural light", href: "/solutions#architectural", image: "/images/expertise-architectural.jpg" },
-      { title: "Façade", desc: "Grazing, washing, media façades", href: "/solutions#facade", image: "/images/expertise-facade.jpg" },
-      { title: "Landscape", desc: "Paths, water, planting, public realm", href: "/solutions#landscape", image: "/images/expertise-landscape.jpg" },
+      { title: "Architectural", desc: "Interior and structural light", href: "/solutions/architectural-lighting", image: "/images/expertise-architectural.jpg" },
+      { title: "Façade", desc: "Grazing, washing, media façades", href: "/solutions/facade-lighting", image: "/images/expertise-facade.jpg" },
+      { title: "Landscape", desc: "Paths, water, planting, public realm", href: "/solutions/landscape-lighting", image: "/images/expertise-landscape.jpg" },
     ],
     who: {
       label: "Who we are",
@@ -201,15 +202,15 @@ export const site = {
       sub: "From a villa garden to a tower façade, XECATO plans, supplies and installs the light it needs.",
       more: { href: "/solutions", label: "All solutions" },
       items: [
-        { title: "Architectural lighting", desc: "Interior and structural light that reveals form, material and proportion.", chip: "3000 K · CRI 90+", image: "/images/expertise-architectural.jpg", href: "/solutions#architectural" },
-        { title: "Façade lighting", desc: "Grazing, washing and accent systems rated for Gulf heat, dust and salt air.", chip: "IP66 · IK08", image: "/images/expertise-facade.jpg", href: "/solutions#facade" },
-        { title: "Landscape lighting", desc: "Paths, water and planting with low glare and fixtures that disappear by day.", chip: "IP67 · 2700 K", image: "/images/expertise-landscape.jpg", href: "/solutions#landscape" },
-        { title: "Lighting design & calculation", desc: "Concepts, DIALux calculations and visuals prepared for consultant approval.", chip: "DIALux · UAE standards", image: "/images/solution-design.jpg", href: "/solutions#design" },
-        { title: "Smart lighting & controls", desc: "Scenes, schedules and dimming on Lutron, Dynalite, Legrand and DALI.", chip: "DALI · KNX · app", image: "/images/solution-controls.jpg", href: "/solutions#controls" },
-        { title: "Solar lighting", desc: "Standalone luminaires for roads, parks and compounds, with no trenching.", chip: "36 h autonomy · LiFePO4", image: "/images/solution-solar.jpg", href: "/solutions#solar" },
-        { title: "Retrofit & energy upgrades", desc: "LED conversions and control upgrades with the energy case documented first.", chip: "Up to 60% saving", image: "/images/project-02.jpg", href: "/solutions#retrofit" },
-        { title: "Supply & installation", desc: "Fixtures, drivers and controls delivered to programme and installed by certified teams.", chip: "Supply · install · commission", image: "/images/solution-install.jpg", href: "/solutions#installation" },
-        { title: "Maintenance & after-sales", desc: "Cleaning, re-aiming and driver replacement for the life of the installation.", chip: "Scheduled · on call", image: "/images/project-06.jpg", href: "/solutions#maintenance" },
+        { title: "Architectural lighting", desc: "Interior and structural light that reveals form, material and proportion.", chip: "3000 K · CRI 90+", image: "/images/expertise-architectural.jpg", href: "/solutions/architectural-lighting" },
+        { title: "Façade lighting", desc: "Grazing, washing and accent systems rated for Gulf heat, dust and salt air.", chip: "IP66 · IK08", image: "/images/expertise-facade.jpg", href: "/solutions/facade-lighting" },
+        { title: "Landscape lighting", desc: "Paths, water and planting with low glare and fixtures that disappear by day.", chip: "IP67 · 2700 K", image: "/images/expertise-landscape.jpg", href: "/solutions/landscape-lighting" },
+        { title: "Lighting design & calculation", desc: "Concepts, DIALux calculations and visuals prepared for consultant approval.", chip: "DIALux · UAE standards", image: "/images/solution-design.jpg", href: "/solutions/lighting-design-calculation" },
+        { title: "Smart lighting & controls", desc: "Scenes, schedules and dimming on Lutron, Dynalite, Legrand and DALI.", chip: "DALI · KNX · app", image: "/images/solution-controls.jpg", href: "/solutions/smart-lighting-controls" },
+        { title: "Solar lighting", desc: "Standalone luminaires for roads, parks and compounds, with no trenching.", chip: "36 h autonomy · LiFePO4", image: "/images/solution-solar.jpg", href: "/solutions/solar-lighting" },
+        { title: "Retrofit & energy upgrades", desc: "LED conversions and control upgrades with the energy case documented first.", chip: "Up to 60% saving", image: "/images/project-02.jpg", href: "/solutions/retrofit-led-energy-upgrades" },
+        { title: "Supply & installation", desc: "Fixtures, drivers and controls delivered to programme and installed by certified teams.", chip: "Supply · install · commission", image: "/images/solution-install.jpg", href: "/solutions/installation-commissioning" },
+        { title: "Maintenance & after-sales", desc: "Cleaning, re-aiming and driver replacement for the life of the installation.", chip: "Scheduled · on call", image: "/images/project-06.jpg", href: "/solutions/maintenance-after-sales" },
       ],
     },
     philosophy: {
