@@ -13,7 +13,7 @@ export default function Cta() {
         <div className="relative grid gap-8 md:grid-cols-12 md:items-end">
           <p className="label text-bg/70 md:col-span-4">{cta.label}</p>
           <div className="md:col-span-8">
-            <h2 className="font-display text-3xl font-300 leading-[1.1] tracking-[-0.01em] md:text-5xl">{cta.headline}</h2>
+            <h2 className="font-display text-3xl font-700 leading-[1.1] tracking-[-0.01em] md:text-5xl">{cta.headline}</h2>
             <Link
               href={cta.link.href}
               className="group mt-8 inline-flex items-center gap-4 border-b border-bg/60 pb-2 font-display text-sm tracking-[0.22em] uppercase transition-colors duration-500 hover:border-bg"

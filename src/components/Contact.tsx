@@ -44,7 +44,7 @@ export default function Contact() {
         <Reveal className="md:col-span-7">
           {status.state === "sent" ? (
             <div>
-              <p className="font-display text-2xl font-300 text-fg">{f.sent}</p>
+              <p className="font-display text-2xl font-700 text-fg">{f.sent}</p>
               <button type="button" onClick={() => setStatus({ state: "idle" })} className="label mt-6 text-fg-muted hover:text-accent">
                 {f.another}
               </button>

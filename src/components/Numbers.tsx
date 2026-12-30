@@ -45,7 +45,7 @@ export default function Numbers() {
         <ul className="grid gap-12 sm:grid-cols-3 md:col-span-8">
           {numbers.items.map((item, i) => (
             <Reveal as="li" key={item.label} delay={0.15 + i * 0.12}>
-              <p className="text-logo font-display text-6xl font-300 leading-none tracking-[-0.02em] md:text-7xl">
+              <p className="text-logo font-display text-6xl font-700 leading-none tracking-[-0.02em] md:text-7xl">
                 <Counter value={item.value} suffix={item.suffix} />
               </p>
               <p className="mt-4 text-sm text-fg-muted">{item.label}</p>

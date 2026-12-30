@@ -21,7 +21,7 @@ export default function FeaturedProject() {
         <div className="mx-auto grid max-w-[1280px] gap-6 px-6 pb-14 md:grid-cols-12 md:items-end md:px-10 md:pb-20">
           <Reveal className="md:col-span-7">
             <p className="label">{featured.label}</p>
-            <h2 className="mt-4 font-display text-3xl font-300 leading-[1.1] tracking-[-0.01em] text-fg md:text-5xl">{featured.name}</h2>
+            <h2 className="mt-4 font-display text-3xl font-700 leading-[1.1] tracking-[-0.01em] text-fg md:text-5xl">{featured.name}</h2>
             <p className="mt-3 text-sm text-fg-muted">{featured.type}</p>
           </Reveal>
           <Reveal delay={0.15} className="md:col-span-5">

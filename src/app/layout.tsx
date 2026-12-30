@@ -10,10 +10,10 @@ import "./globals.css";
 
 // Self-hosted variable fonts (latin subset) so the build never depends on
 // reaching Google Fonts from the build server.
-const manrope = localFont({
-  src: "../fonts/Manrope-latin.woff2",
-  variable: "--font-manrope",
-  weight: "200 800",
+const syne = localFont({
+  src: "../fonts/Syne-latin.woff2",
+  variable: "--font-syne",
+  weight: "400 800",
   display: "swap",
 });
 
@@ -51,7 +51,7 @@ export default function RootLayout({
     <html
       lang={site.locale.lang}
       dir={site.locale.dir}
-      className={`${manrope.variable} ${inter.variable} h-full antialiased`}
+      className={`${syne.variable} ${inter.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-bg text-fg">
         <OrganizationSchema />

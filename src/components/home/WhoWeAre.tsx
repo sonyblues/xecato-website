@@ -40,7 +40,7 @@ export default function WhoWeAre() {
           <p className="label">{who.label}</p>
         </Reveal>
         <div className="md:col-span-8">
-          <Reveal as="h2" delay={0.15} className="font-display text-3xl font-300 leading-[1.1] tracking-[-0.01em] text-fg md:text-5xl">
+          <Reveal as="h2" delay={0.15} className="font-display text-3xl font-700 leading-[1.1] tracking-[-0.01em] text-fg md:text-5xl">
             {who.headline}
           </Reveal>
           <div className="mt-8 grid gap-6 md:grid-cols-2">
@@ -64,7 +64,7 @@ export default function WhoWeAre() {
             delay={i * 0.12}
             className={`py-10 md:py-12 ${i < 2 ? "border-b border-hairline sm:border-b-0 sm:border-e sm:pe-8" : ""} ${i > 0 ? "sm:ps-8" : ""}`}
           >
-            <p className="text-logo font-display text-5xl font-300 leading-none tracking-[-0.02em] md:text-6xl">
+            <p className="text-logo font-display text-5xl font-700 leading-none tracking-[-0.02em] md:text-6xl">
               <Counter value={s.value} suffix={s.suffix} />
             </p>
             <p className="mt-4 font-display text-base text-fg">{s.label}</p>

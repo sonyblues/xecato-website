@@ -54,7 +54,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         <header className="grid gap-10 py-10 md:grid-cols-12 md:py-14">
           <div className="md:col-span-7">
             <Reveal><p className="label">{fmt(a.date)} · {a.readMinutes} min read</p></Reveal>
-            <Reveal as="h1" delay={0.15} className="mt-6 font-display text-4xl font-300 leading-[1.05] tracking-[-0.01em] text-fg md:text-6xl">{a.title}</Reveal>
+            <Reveal as="h1" delay={0.15} className="mt-6 font-display text-4xl font-700 leading-[1.05] tracking-[-0.01em] text-fg md:text-6xl">{a.title}</Reveal>
             <Reveal as="p" delay={0.3} className="mt-8 max-w-xl text-base leading-relaxed text-fg-muted md:text-lg">{a.excerpt}</Reveal>
           </div>
           <LightReveal delay={0.2} className="relative aspect-[4/3] overflow-hidden bg-bg-elevated md:col-span-5">
@@ -66,7 +66,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           <div className="md:col-span-7 md:col-start-5">
             {a.sections.map((s, i) => (
               <Reveal key={i} delay={0.05} className="mb-10">
-                {s.heading && <h2 className="mb-4 font-display text-2xl font-400 text-fg">{s.heading}</h2>}
+                {s.heading && <h2 className="mb-4 font-display text-2xl font-600 text-fg">{s.heading}</h2>}
                 {s.paragraphs.map((p, j) => (
                   <p key={j} className="mb-5 max-w-2xl text-base leading-relaxed text-fg-muted md:text-[17px]">{p}</p>
                 ))}

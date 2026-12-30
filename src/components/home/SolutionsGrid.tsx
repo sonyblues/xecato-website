@@ -34,7 +34,7 @@ export default function SolutionsGrid() {
                 {s.chip}
               </span>
               <div className="absolute inset-x-0 bottom-0 p-6">
-                <h3 className="font-display text-xl font-500 text-fg md:text-2xl">{s.title}</h3>
+                <h3 className="font-display text-xl font-600 text-fg md:text-2xl">{s.title}</h3>
                 <p className="mt-2 max-w-xs text-sm leading-relaxed text-fg-muted">{s.desc}</p>
                 <span className="mt-4 inline-flex items-center gap-3 font-display text-xs tracking-[0.2em] text-accent uppercase">
                   Explore

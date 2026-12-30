@@ -28,12 +28,12 @@ export default function FaqPage() {
             <Rule />
             <div className="grid gap-6 py-12 md:grid-cols-12 md:py-14">
               <Reveal className="md:col-span-4">
-                <Link href={`/solutions/${g.slug}`} className="font-display text-xl font-500 text-fg transition-colors duration-500 hover:text-accent md:text-2xl">{g.title}</Link>
+                <Link href={`/solutions/${g.slug}`} className="font-display text-xl font-600 text-fg transition-colors duration-500 hover:text-accent md:text-2xl">{g.title}</Link>
               </Reveal>
               <dl className="md:col-span-8">
                 {g.faqs.map((f, i) => (
                   <Reveal key={f.q} delay={i * 0.06} className="border-b border-hairline py-5 first:border-t">
-                    <dt className="font-display text-base font-400 text-fg md:text-lg">{f.q}</dt>
+                    <dt className="font-display text-base font-600 text-fg md:text-lg">{f.q}</dt>
                     <dd className="mt-2 max-w-2xl text-sm leading-relaxed text-fg-muted md:text-[15px]">{f.a}</dd>
                   </Reveal>
                 ))}

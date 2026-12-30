@@ -18,7 +18,7 @@ export default function InsightsTeaser() {
                 <Image src={a.image} alt="" fill sizes="(min-width: 640px) 33vw, 100vw" className="object-cover opacity-80 transition-transform duration-[1600ms] group-hover:scale-[1.04]" />
               </div>
               <p className="label mt-5 text-fg-faint">{fmt(a.date)}</p>
-              <h3 className="mt-3 font-display text-lg font-500 text-fg transition-colors duration-500 group-hover:text-accent md:text-xl">{a.title}</h3>
+              <h3 className="mt-3 font-display text-lg font-600 text-fg transition-colors duration-500 group-hover:text-accent md:text-xl">{a.title}</h3>
             </Link>
           </Reveal>
         ))}

@@ -21,7 +21,7 @@ export default function Expertise() {
             </LightReveal>
             <Reveal delay={0.2 + i * 0.15} className="mt-8">
               <p className="label">{item.n}</p>
-              <h3 className="mt-4 font-display text-2xl font-400 tracking-[-0.01em] text-fg">{item.title}</h3>
+              <h3 className="mt-4 font-display text-2xl font-600 tracking-[-0.01em] text-fg">{item.title}</h3>
               <p className="mt-4 max-w-sm text-sm leading-relaxed text-fg-muted md:text-[15px]">{item.desc}</p>
             </Reveal>
           </li>

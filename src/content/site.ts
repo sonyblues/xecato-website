@@ -28,7 +28,7 @@ export const site = {
   solutions: {
     label: "Solutions",
     headline: "Everything between the first sketch and the last aiming session.",
-    intro: "Twenty-four lighting solutions, from consultation and calculation to supply, installation and long-term care. One team carries the lighting of a project end to end.",
+    intro: "Thirty-two lighting solutions, from consultation and calculation to supply, installation and long-term care. One team carries the lighting of a project end to end.",
     items: [
       { n: "01", slug: "consultation", title: "Lighting Consultation", desc: "We read the brief, the drawings and the site, then set a lighting approach that suits the architecture, the budget and the standard it must meet." },
       { n: "02", slug: "design", title: "Lighting Design & Calculation", desc: "Concepts, layouts, lux and uniformity calculations and rendered visualisations, prepared for consultant review and authority approval." },

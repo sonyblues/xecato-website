@@ -43,7 +43,7 @@ export function Section({
           </Reveal>
           <div className="md:col-span-8">
             {headline && (
-              <Reveal as="h2" delay={0.15} className="font-display text-3xl font-300 leading-[1.1] tracking-[-0.01em] text-fg md:text-5xl">
+              <Reveal as="h2" delay={0.15} className="font-display text-3xl font-700 leading-[1.1] tracking-[-0.01em] text-fg md:text-5xl">
                 {headline}
               </Reveal>
             )}
@@ -68,7 +68,7 @@ export function PageHeader({ label, headline, lead }: { label: string; headline:
       <Reveal>
         <p className="label">{label}</p>
       </Reveal>
-      <Reveal as="h1" delay={0.15} className="mt-6 max-w-4xl font-display text-4xl font-300 leading-[1.05] tracking-[-0.01em] text-fg md:text-6xl">
+      <Reveal as="h1" delay={0.15} className="mt-6 max-w-4xl font-display text-4xl font-700 leading-[1.05] tracking-[-0.01em] text-fg md:text-6xl">
         {headline}
       </Reveal>
       {lead && (

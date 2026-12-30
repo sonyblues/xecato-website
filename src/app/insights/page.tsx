@@ -27,7 +27,7 @@ export default function InsightsPage() {
                   <Image src={a.image} alt="" fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="object-cover opacity-80 transition-transform duration-[1600ms] group-hover:scale-[1.04]" />
                 </div>
                 <p className="label mt-5 text-fg-faint">{fmt(a.date)} · {a.readMinutes} min read</p>
-                <h2 className="mt-3 font-display text-xl font-500 text-fg transition-colors duration-500 group-hover:text-accent md:text-2xl">{a.title}</h2>
+                <h2 className="mt-3 font-display text-xl font-600 text-fg transition-colors duration-500 group-hover:text-accent md:text-2xl">{a.title}</h2>
                 <p className="mt-3 text-sm leading-relaxed text-fg-muted">{a.excerpt}</p>
               </Link>
             </Reveal>

@@ -17,7 +17,7 @@ export default function About() {
           <ul className="mt-12 grid gap-8 sm:grid-cols-3">
             {about.pillars.map((p, i) => (
               <Reveal as="li" key={p.title} delay={0.2 + i * 0.1} className="border-t border-accent pt-4">
-                <h3 className="font-display text-lg font-400 text-fg">{p.title}</h3>
+                <h3 className="font-display text-lg font-600 text-fg">{p.title}</h3>
                 <p className="mt-2 text-sm text-fg-muted">{p.desc}</p>
               </Reveal>
             ))}
@@ -36,13 +36,13 @@ export default function About() {
       <div className="grid gap-8 py-20 md:grid-cols-12 md:py-28">
         <Reveal className="md:col-span-4">
           <p className="label">{about.principles.label}</p>
-          <h2 className="mt-4 font-display text-2xl font-300 text-fg md:text-3xl">{about.principles.headline}</h2>
+          <h2 className="mt-4 font-display text-2xl font-700 text-fg md:text-3xl">{about.principles.headline}</h2>
           <p className="mt-4 max-w-xs text-sm text-fg-muted">{about.principles.sub}</p>
         </Reveal>
         <ul className="grid gap-5 sm:grid-cols-2 md:col-span-8">
           {about.principles.items.map((p, i) => (
-            <Reveal as="li" key={p.title} delay={i * 0.08} className="border border-hairline p-6">
-              <h3 className="font-display text-lg font-500 text-fg">{p.title}</h3>
+            <Reveal as="li" key={p.title} delay={i * 0.08} className="card-glow border border-hairline p-6">
+              <h3 className="font-display text-lg font-600 text-fg">{p.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-fg-muted">{p.desc}</p>
             </Reveal>
           ))}
@@ -53,11 +53,11 @@ export default function About() {
       <div className="grid gap-10 py-20 md:grid-cols-2 md:py-28">
         <Reveal>
           <p className="label">Our mission</p>
-          <p className="mt-4 max-w-md font-display text-2xl font-300 leading-snug text-fg md:text-3xl">{about.mission}</p>
+          <p className="mt-4 max-w-md font-display text-2xl font-700 leading-snug text-fg md:text-3xl">{about.mission}</p>
         </Reveal>
         <Reveal delay={0.1}>
           <p className="label">Our vision</p>
-          <p className="mt-4 max-w-md font-display text-2xl font-300 leading-snug text-fg md:text-3xl">{about.vision}</p>
+          <p className="mt-4 max-w-md font-display text-2xl font-700 leading-snug text-fg md:text-3xl">{about.vision}</p>
         </Reveal>
       </div>
 

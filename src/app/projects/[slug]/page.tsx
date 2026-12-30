@@ -48,7 +48,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             </nav>
             <Reveal>
               <p className="label">{p.category} · {p.type}</p>
-              <h1 className="mt-4 font-display text-4xl font-300 leading-[1.05] tracking-[-0.01em] text-fg md:text-6xl">{p.name}</h1>
+              <h1 className="mt-4 font-display text-4xl font-700 leading-[1.05] tracking-[-0.01em] text-fg md:text-6xl">{p.name}</h1>
               <p className="mt-3 text-base text-fg-muted">{p.location}</p>
             </Reveal>
           </div>
@@ -66,7 +66,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             </ul>
           </Reveal>
           <div className="md:col-span-7 md:col-start-6">
-            <Reveal as="p" className="font-display text-2xl font-300 leading-snug text-fg md:text-3xl">{p.summary}</Reveal>
+            <Reveal as="p" className="font-display text-2xl font-700 leading-snug text-fg md:text-3xl">{p.summary}</Reveal>
             {p.body.map((b, i) => (
               <Reveal as="p" key={i} delay={0.1 + i * 0.08} className="mt-6 max-w-xl text-base leading-relaxed text-fg-muted md:text-[17px]">{b}</Reveal>
             ))}

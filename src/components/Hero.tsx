@@ -50,15 +50,16 @@ export default function Hero() {
           </motion.p>
           <motion.h1
             {...fade(1.1)}
-            className="max-w-4xl font-display text-[2.6rem] font-300 leading-[1.05] tracking-[-0.01em] text-fg sm:text-6xl md:text-7xl"
+            className="max-w-4xl font-display text-[2.6rem] font-700 leading-[1.05] tracking-[-0.01em] text-fg sm:text-6xl md:text-7xl"
           >
             We shape how architecture is <em className="font-serif-italic text-logo">seen</em> after dark.
           </motion.h1>
           <motion.div {...fade(1.4)} className="mt-10 flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
             <p className="max-w-md text-base leading-relaxed text-fg-muted md:text-lg">{hero.sub}</p>
-            <ArrowLink href="/projects" className="self-start">
-              {hero.cta}
-            </ArrowLink>
+            <div className="flex flex-wrap items-center gap-6">
+              <Link href="/contact" className="btn-primary">Start a project</Link>
+              <ArrowLink href="/projects">{hero.cta}</ArrowLink>
+            </div>
           </motion.div>
         </div>
       </div>
@@ -74,7 +75,7 @@ export default function Hero() {
             <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(14,14,15,0.9),rgba(14,14,15,0.4))]" />
             <Link href={c.href} className="absolute inset-0 flex items-center justify-between px-6 md:px-10">
               <span>
-                <span className="block font-display text-xl font-500 text-fg md:text-2xl">{c.title}</span>
+                <span className="block font-display text-xl font-600 text-fg md:text-2xl">{c.title}</span>
                 <span className="mt-1 block text-xs text-fg-muted md:text-sm">{c.desc}</span>
               </span>
               <span aria-hidden className="line-logo h-px w-8 transition-all duration-500 group-hover:w-14" />

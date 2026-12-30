@@ -79,7 +79,7 @@ export default function Projects({ limit, headline }: { limit?: number; headline
                 </div>
                 <div className="mt-5 flex flex-col gap-3 border-t border-hairline pt-4 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
                   <div className="min-w-0">
-                    <h3 className="font-display text-lg font-400 text-fg transition-colors duration-500 group-hover:text-accent">{p.name}</h3>
+                    <h3 className="font-display text-lg font-600 text-fg transition-colors duration-500 group-hover:text-accent">{p.name}</h3>
                     <p className="mt-1 text-sm text-fg-muted">{p.location}</p>
                   </div>
                   <p className="label text-fg-faint sm:text-end">{p.category} · {p.type}</p>

@@ -111,7 +111,7 @@ export default function SeoPageTemplate({
             <ul className="grid gap-8 py-16 md:grid-cols-3 md:py-20">
               {page.benefits.map((b, i) => (
                 <Reveal as="li" key={b.title} delay={i * 0.1} className="border-t border-accent pt-5">
-                  <h2 className="font-display text-xl font-500 text-fg">{b.title}</h2>
+                  <h2 className="font-display text-xl font-600 text-fg">{b.title}</h2>
                   <p className="mt-3 text-sm leading-relaxed text-fg-muted">{b.desc}</p>
                 </Reveal>
               ))}
@@ -123,12 +123,12 @@ export default function SeoPageTemplate({
         <div className="grid gap-8 py-16 md:grid-cols-12 md:py-20">
           <Reveal className="md:col-span-4">
             <p className="label">Questions</p>
-            <h2 className="mt-4 font-display text-2xl font-300 text-fg md:text-3xl">Frequently asked</h2>
+            <h2 className="mt-4 font-display text-2xl font-700 text-fg md:text-3xl">Frequently asked</h2>
           </Reveal>
           <dl className="md:col-span-8">
             {page.faqs.map((f, i) => (
               <Reveal key={f.q} delay={i * 0.08} className="border-b border-hairline py-6 first:border-t">
-                <dt className="font-display text-lg font-400 text-fg">{f.q}</dt>
+                <dt className="font-display text-lg font-600 text-fg">{f.q}</dt>
                 <dd className="mt-3 max-w-2xl text-sm leading-relaxed text-fg-muted md:text-[15px]">{f.a}</dd>
               </Reveal>
             ))}
