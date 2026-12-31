@@ -25,8 +25,8 @@ export default function FaqPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      <PageHeader label="FAQ" headline="The questions we are asked most." lead="Grouped by solution. If yours is not here, send it to us and we will answer it the same day." />
-      <div className="mx-auto max-w-[1280px] px-6 pb-24 md:px-10 md:pb-32">
+      <PageHeader label="FAQ" headline="The questions we are asked most." lead="Grouped by solution. If yours is not here, send it to us and we will answer it the same day." image="/images/project-07.jpg" imageAlt="Landscape lighting along a garden path" crumbs={[{ name: "FAQ", href: "/faq" }]} />
+      <div className="mx-auto max-w-[1920px] px-6 pb-24 pt-8 md:pt-12 md:px-10 lg:px-14 xl:px-20 md:pb-32">
         {groups.map((g) => (
           <div key={g.slug} id={g.slug} className="scroll-mt-28">
             <Rule />

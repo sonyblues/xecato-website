@@ -17,8 +17,8 @@ const fmt = (d: string) => new Date(d).toLocaleDateString("en-GB", { day: "numer
 export default function InsightsPage() {
   return (
     <>
-      <PageHeader label="Insights" headline="What we have learned, written down." lead="Short, practical guides on the decisions that shape a lighting project in the Gulf: approvals, specifications, controls and cost." />
-      <div className="mx-auto max-w-[1280px] px-6 pb-24 md:px-10 md:pb-32">
+      <PageHeader label="Insights" headline="What we have learned, written down." lead="Short, practical guides on the decisions that shape a lighting project in the Gulf: approvals, specifications, controls and cost." image="/images/project-06.jpg" imageAlt="Interior lit with warm linear light" crumbs={[{ name: "Insights", href: "/insights" }]} />
+      <div className="mx-auto max-w-[1920px] px-6 pb-24 pt-16 md:pt-24 md:px-10 lg:px-14 xl:px-20 md:pb-32">
         <ul className="grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
           {insights.map((a, i) => (
             <Reveal as="li" key={a.slug} delay={(i % 3) * 0.1}>

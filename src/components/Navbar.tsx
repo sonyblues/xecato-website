@@ -72,7 +72,7 @@ export default function Navbar() {
       }`}
       onMouseLeave={hide}
     >
-      <nav className="mx-auto flex max-w-[1280px] items-center justify-between px-6 py-5 md:px-10">
+      <nav className="mx-auto flex max-w-[1920px] items-center justify-between px-6 py-5 md:px-10 lg:px-14 xl:px-20">
         <Link href="/" aria-label="XECATO home" onClick={closeAll}>
           <Logo className="h-6 w-auto md:h-7" />
         </Link>
@@ -123,7 +123,7 @@ export default function Navbar() {
         }`}
         onMouseEnter={() => panel && show(panel)}
       >
-        <div className="mx-auto max-w-[1280px] px-6 py-10 md:px-10">
+        <div className="mx-auto max-w-[1920px] px-6 py-10 md:px-10 lg:px-14 xl:px-20">
           {panel === "solutions" && (
             <div className="grid gap-10 lg:grid-cols-12">
               {solutionGroups.map((g) => (

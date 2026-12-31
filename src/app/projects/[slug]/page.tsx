@@ -41,7 +41,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           )}
         </LightReveal>
         <div className="absolute inset-x-0 bottom-0">
-          <div className="mx-auto max-w-[1280px] px-6 pb-14 md:px-10 md:pb-20">
+          <div className="mx-auto max-w-[1920px] px-6 pb-14 md:px-10 lg:px-14 xl:px-20 md:pb-20">
             <nav aria-label="Breadcrumb" className="mb-6 flex gap-2 text-[11px] tracking-[0.2em] text-fg-faint uppercase">
               <Link href="/" className="hover:text-accent">Home</Link><span aria-hidden>/</span>
               <Link href="/projects" className="hover:text-accent">Projects</Link>
@@ -55,7 +55,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
 
-      <section className="mx-auto max-w-[1280px] px-6 md:px-10">
+      <section className="mx-auto max-w-[1920px] px-6 md:px-10 lg:px-14 xl:px-20">
         <div className="grid gap-12 py-16 md:grid-cols-12 md:py-24">
           <Reveal className="md:col-span-4">
             <p className="label">Scope</p>

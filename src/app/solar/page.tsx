@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Cta from "@/components/Cta";
-import PageIndex from "@/components/PageIndex";
+import ServiceRows from "@/components/ServiceRows";
+import WhereToStart from "@/components/WhereToStart";
 import Reveal, { LightReveal, Rule } from "@/components/Reveal";
 import { ArrowLink, PageHeader } from "@/components/Section";
 import { SITE_URL } from "@/components/SeoPageTemplate";
-import { solar, solarOverview as o } from "@/content/solar";
+import { solar, solarBySlug, solarGroups, solarOverview as o } from "@/content/solar";
 
 export const metadata: Metadata = {
   title: { absolute: o.metaTitle },
@@ -15,6 +16,10 @@ export const metadata: Metadata = {
 };
 
 export default function SolarPage() {
+  const starters = o.starters.map((s) => ({
+    situation: s.situation,
+    links: s.slugs.map(solarBySlug).filter((p) => !!p).map((p) => ({ label: p.title, href: `/solar/${p.slug}` })),
+  }));
   const schema = [
     {
       "@context": "https://schema.org",
@@ -44,10 +49,10 @@ export default function SolarPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      <PageHeader label={o.label} headline={o.headline} lead={o.intro} />
+      <PageHeader label={o.label} headline={o.headline} lead={o.intro} image="/images/solar/hero.jpg" imageAlt="Utility-scale solar array at sunset" crumbs={[{ name: "Solar & Renewable Energy", href: "/solar" }]} />
 
       {/* Overview: three pillars beside the cover visual */}
-      <section className="mx-auto max-w-[1280px] px-6 md:px-10">
+      <section className="mx-auto max-w-[1920px] px-6 pt-16 md:px-10 md:pt-24 lg:px-14 xl:px-20">
         <div className="grid gap-12 pb-20 md:grid-cols-12 md:pb-28">
           <ul className="grid content-start gap-8 md:col-span-6">
             {o.pillars.map((p, i) => (
@@ -90,18 +95,11 @@ export default function SolarPage() {
       </section>
 
       {/* Solutions portfolio */}
-      <section className="mx-auto max-w-[1280px] px-6 pt-16 md:px-10 md:pt-20">
-        <Reveal>
-          <p className="label">Solutions portfolio</p>
-          <h2 className="mt-4 font-display text-3xl font-700 leading-[1.1] text-fg md:text-5xl">Eleven ways to put the sun to work.</h2>
-        </Reveal>
-      </section>
-      <div className="pt-10 md:pt-14">
-        <PageIndex pages={solar} base="/solar" />
-      </div>
+      <ServiceRows pages={solar} base="/solar" groups={solarGroups} intro={{ label: "Solutions portfolio", headline: "Eleven ways to put the sun to work." }} />
+      <WhereToStart items={starters} />
 
       {/* Delivery methodology */}
-      <section className="mx-auto max-w-[1280px] px-6 md:px-10">
+      <section className="mx-auto max-w-[1920px] px-6 md:px-10 lg:px-14 xl:px-20">
         <Rule />
         <div className="grid gap-8 py-16 md:grid-cols-12 md:py-20">
           <Reveal className="md:col-span-4">

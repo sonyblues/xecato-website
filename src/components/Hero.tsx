@@ -44,7 +44,7 @@ export default function Hero() {
         <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(14,14,15,0.96)_0%,rgba(14,14,15,0.55)_40%,rgba(14,14,15,0.15)_70%,rgba(14,14,15,0.4)_100%)]" />
         <div className="absolute inset-y-0 start-0 w-1/2 bg-[linear-gradient(to_right,rgba(14,14,15,0.7),transparent)] rtl:bg-[linear-gradient(to_left,rgba(14,14,15,0.7),transparent)]" />
 
-        <div className="relative mx-auto w-full max-w-[1280px] px-6 pb-20 pt-40 md:px-10 md:pb-28">
+        <div className="relative mx-auto w-full max-w-[1920px] px-6 pb-20 pt-40 md:px-10 lg:px-14 xl:px-20 md:pb-28">
           <motion.p {...fade(0.9)} className="label mb-6">
             {hero.label}
           </motion.p>
@@ -73,7 +73,7 @@ export default function Hero() {
           <li key={c.title} className={`group relative h-28 overflow-hidden md:h-36 ${i < 2 ? "border-b border-hairline sm:border-b-0 sm:border-e" : ""}`}>
             <Image src={c.image} alt="" fill sizes="33vw" className="object-cover opacity-40 transition-all duration-[1400ms] group-hover:scale-105 group-hover:opacity-60" />
             <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(14,14,15,0.9),rgba(14,14,15,0.4))]" />
-            <Link href={c.href} className="absolute inset-0 flex items-center justify-between px-6 md:px-10">
+            <Link href={c.href} className="absolute inset-0 flex items-center justify-between px-6 md:px-10 lg:px-14 xl:px-20">
               <span>
                 <span className="block font-display text-xl font-600 text-fg md:text-2xl">{c.title}</span>
                 <span className="mt-1 block text-xs text-fg-muted md:text-sm">{c.desc}</span>

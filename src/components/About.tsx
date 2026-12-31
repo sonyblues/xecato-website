@@ -7,7 +7,7 @@ import { solarOverview } from "@/content/solar";
 export default function About() {
   const { about } = site;
   return (
-    <div className="mx-auto max-w-[1280px] px-6 md:px-10">
+    <div className="mx-auto max-w-[1920px] px-6 md:px-10 lg:px-14 xl:px-20">
       <div className="grid gap-12 pb-24 md:grid-cols-12 md:pb-32">
         <div className="md:col-span-7">
           {about.body.map((p, i) => (

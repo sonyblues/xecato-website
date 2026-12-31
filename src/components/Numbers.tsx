@@ -36,7 +36,7 @@ function Counter({ value, suffix }: { value: number; suffix: string }) {
 export default function Numbers() {
   const { numbers } = site;
   return (
-    <section id="numbers" className="mx-auto max-w-[1280px] px-6 md:px-10">
+    <section id="numbers" className="mx-auto max-w-[1920px] px-6 md:px-10 lg:px-14 xl:px-20">
       <Rule />
       <div className="grid gap-12 py-20 md:grid-cols-12 md:py-28">
         <Reveal className="md:col-span-4">

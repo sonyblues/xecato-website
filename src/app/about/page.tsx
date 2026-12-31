@@ -16,7 +16,7 @@ export default function AboutPage() {
   const { about } = site;
   return (
     <>
-      <PageHeader label={about.label} headline={about.headline} lead={about.lead} />
+      <PageHeader label={about.label} headline={about.headline} lead={about.lead} image="/images/expertise-facade.jpg" imageAlt="Stone façade grazed by warm light" crumbs={[{ name: "About", href: "/about" }]} />
       <About />
       <Process />
       <Numbers />

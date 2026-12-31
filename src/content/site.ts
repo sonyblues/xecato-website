@@ -30,6 +30,16 @@ export const site = {
     label: "Solutions",
     headline: "Everything between the first sketch and the last aiming session.",
     intro: "Thirty-two lighting solutions, from consultation and calculation to supply, installation and long-term care. One team carries the lighting of a project end to end.",
+    starters: [
+      { situation: "A new villa, or a renovation", slugs: ["interior-lighting", "landscape-lighting", "home-automation"] },
+      { situation: "A tower, hotel or civic building that must be seen at night", slugs: ["facade-lighting", "media-facade-rgbw-lighting", "monument-bridge-lighting"] },
+      { situation: "An office, shop, showroom or hotel interior", slugs: ["architectural-lighting", "cove-linear-led-lighting", "decorative-chandelier-lighting"] },
+      { situation: "A road, park, car park or a site with no power", slugs: ["street-road-lighting", "solar-lighting", "car-park-industrial-lighting"] },
+      { situation: "An existing building that costs too much to light", slugs: ["retrofit-led-energy-upgrades", "lighting-audits-energy-studies", "smart-lighting-controls"] },
+      { situation: "You already have drawings and a fixture schedule", slugs: ["product-specification-supply", "installation-commissioning", "for-specifiers-consultants"] },
+      { situation: "A mosque, museum, stadium or marina", slugs: ["mosque-lighting", "museum-gallery-lighting", "sports-stadium-lighting", "marina-waterfront-lighting"] },
+      { situation: "A concept that still needs designing", slugs: ["lighting-consultation", "lighting-design-calculation", "lighting-masterplanning"] },
+    ],
     items: [
       { n: "01", slug: "consultation", title: "Lighting Consultation", desc: "We read the brief, the drawings and the site, then set a lighting approach that suits the architecture, the budget and the standard it must meet." },
       { n: "02", slug: "design", title: "Lighting Design & Calculation", desc: "Concepts, layouts, lux and uniformity calculations and rendered visualisations, prepared for consultant review and authority approval." },

@@ -46,7 +46,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      <article className="mx-auto max-w-[1280px] px-6 pt-28 md:px-10 md:pt-32">
+      <article className="mx-auto max-w-[1920px] px-6 pt-28 md:px-10 lg:px-14 xl:px-20 md:pt-32">
         <nav aria-label="Breadcrumb" className="flex gap-2 text-[11px] tracking-[0.2em] text-fg-faint uppercase">
           <Link href="/" className="hover:text-accent">Home</Link><span aria-hidden>/</span>
           <Link href="/insights" className="hover:text-accent">Insights</Link>

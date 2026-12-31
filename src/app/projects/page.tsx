@@ -13,7 +13,7 @@ export default function ProjectsPage() {
   const { projects } = site;
   return (
     <>
-      <PageHeader label={projects.label} headline={projects.headline} lead="Façades, interiors and landscapes across the Gulf. Filter by discipline." />
+      <PageHeader label={projects.label} headline={projects.headline} lead="Façades, interiors and landscapes across the Gulf. Filter by discipline." image="/images/featured-project.jpg" imageAlt="Illuminated mall façade at night" crumbs={[{ name: "Projects", href: "/projects" }]} />
       <Projects />
       <Cta />
     </>

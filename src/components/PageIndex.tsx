@@ -6,7 +6,7 @@ import type { SeoPage } from "@/content/types";
 /** Hairline grid of cards used by the Solutions, Sectors and Locations hub pages. */
 export default function PageIndex({ pages, base, withImages = true }: { pages: SeoPage[]; base: string; withImages?: boolean }) {
   return (
-    <div className="mx-auto max-w-[1280px] px-6 pb-24 md:px-10 md:pb-32">
+    <div className="mx-auto max-w-[1920px] px-6 pb-24 md:px-10 lg:px-14 xl:px-20 md:pb-32">
       <ul className="grid border-s border-t border-hairline sm:grid-cols-2 lg:grid-cols-3">
         {pages.map((p, i) => (
           <Reveal as="li" key={p.slug} delay={(i % 3) * 0.08} className="card-glow border-b border-e border-hairline">

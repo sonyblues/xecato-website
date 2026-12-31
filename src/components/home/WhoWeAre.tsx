@@ -34,7 +34,7 @@ function Counter({ value, suffix }: { value: number; suffix: string }) {
 export default function WhoWeAre() {
   const { who } = site.home;
   return (
-    <section id="who" className="mx-auto max-w-[1280px] px-6 md:px-10">
+    <section id="who" className="mx-auto max-w-[1920px] px-6 md:px-10 lg:px-14 xl:px-20">
       <div className="grid gap-10 py-20 md:grid-cols-12 md:py-28">
         <Reveal className="md:col-span-4">
           <p className="label">{who.label}</p>

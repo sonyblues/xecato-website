@@ -13,7 +13,7 @@ export default function Footer() {
     { title: "Locations", links: locations.slice(0, 6).map((l) => ({ label: l.title, href: `/locations/${l.slug}` })) },
   ];
   return (
-    <footer className="mx-auto w-full max-w-[1280px] px-6 md:px-10">
+    <footer className="mx-auto w-full max-w-[1920px] px-6 md:px-10 lg:px-14 xl:px-20">
       <div className="grid gap-12 border-t border-hairline py-16 md:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr_1fr_1.3fr]">
         <div className="md:col-span-2 lg:col-span-1">
           <Image src="/brand/logo-light.png" alt="XECATO" width={1100} height={260} className="h-6 w-auto" />

@@ -9,7 +9,7 @@ export default function SolarBand() {
   const picks = solarGroups.flatMap((g) => g.slugs.slice(0, 2)).map(solarBySlug).filter(Boolean);
   return (
     <section id="solar" className="scroll-mt-20">
-      <div className="mx-auto max-w-[1280px] px-6 md:px-10">
+      <div className="mx-auto max-w-[1920px] px-6 md:px-10 lg:px-14 xl:px-20">
         <Rule />
         <div className="grid gap-10 py-20 md:grid-cols-12 md:py-28">
           <LightReveal className="relative aspect-[4/3] overflow-hidden bg-bg-elevated md:col-span-6 md:aspect-auto">
