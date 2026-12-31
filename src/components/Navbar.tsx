@@ -7,12 +7,14 @@ import { useEffect, useRef, useState } from "react";
 import Logo from "./Logo";
 import { locations } from "@/content/locations";
 import { sectors } from "@/content/sectors";
+import { solar, solarBySlug, solarGroups } from "@/content/solar";
 import { solutionBySlug, solutionGroups } from "@/content/solutions";
 
-type Panel = "solutions" | "sectors" | "locations" | null;
+type Panel = "solutions" | "solar" | "sectors" | "locations" | null;
 
 const top = [
   { href: "/solutions", label: "Solutions", panel: "solutions" as const },
+  { href: "/solar", label: "Solar", panel: "solar" as const },
   { href: "/sectors", label: "Sectors", panel: "sectors" as const },
   { href: "/projects", label: "Projects", panel: null },
   { href: "/insights", label: "Insights", panel: null },
@@ -61,6 +63,7 @@ export default function Navbar() {
 
   const solid = scrolled || open || panel !== null || pathname !== "/";
   const featured = solutionBySlug("facade-lighting");
+  const featuredSolar = solarBySlug("solar-pv-engineering");
 
   return (
     <header
@@ -155,6 +158,40 @@ export default function Navbar() {
               )}
             </div>
           )}
+          {panel === "solar" && (
+            <div className="grid gap-10 lg:grid-cols-12">
+              {solarGroups.map((g) => (
+                <div key={g.title} className="lg:col-span-3">
+                  <p className="label text-fg-faint">{g.title}</p>
+                  <ul className="mt-4 grid gap-2">
+                    {g.slugs.map((slug) => {
+                      const s = solarBySlug(slug);
+                      return s ? (
+                        <li key={slug}>
+                          <Link href={`/solar/${slug}`} onClick={closeAll} className="block text-sm text-fg-muted transition-colors duration-300 hover:text-fg">
+                            {s.title}
+                          </Link>
+                        </li>
+                      ) : null;
+                    })}
+                  </ul>
+                </div>
+              ))}
+              {featuredSolar && (
+                <Link href="/solar" onClick={closeAll} className="group relative hidden overflow-hidden lg:col-span-3 lg:block">
+                  <div className="relative aspect-[4/3]">
+                    <Image src="/images/solar/hero.jpg" alt="" fill sizes="25vw" className="object-cover opacity-80 transition-transform duration-[1600ms] group-hover:scale-[1.04]" />
+                    <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(14,14,15,0.95),rgba(14,14,15,0.1))]" />
+                    <div className="absolute inset-x-0 bottom-0 p-6">
+                      <p className="label">Solar & renewable energy</p>
+                      <p className="mt-2 font-display text-xl font-700 text-fg">Powering practical energy solutions.</p>
+                      <p className="mt-1 text-sm text-fg-muted">Generation, storage and integrated power systems.</p>
+                    </div>
+                  </div>
+                </Link>
+              )}
+            </div>
+          )}
           {panel === "sectors" && (
             <div className="grid gap-10 lg:grid-cols-12">
               <ul className="grid gap-x-10 gap-y-3 sm:grid-cols-2 lg:col-span-8">
@@ -224,8 +261,10 @@ export default function Navbar() {
                   <ul className="grid gap-2 pb-4 ps-1">
                     {(l.panel === "solutions"
                       ? solutionGroups.flatMap((g) => g.slugs.map((slug) => ({ href: `/solutions/${slug}`, label: solutionBySlug(slug)?.title ?? slug })))
-                      : l.panel === "sectors"
-                        ? sectors.map((s) => ({ href: `/sectors/${s.slug}`, label: s.title }))
+                      : l.panel === "solar"
+                        ? solar.map((s) => ({ href: `/solar/${s.slug}`, label: s.title }))
+                        : l.panel === "sectors"
+                          ? sectors.map((s) => ({ href: `/sectors/${s.slug}`, label: s.title }))
                         : locations.map((x) => ({ href: `/locations/${x.slug}`, label: x.title }))
                     ).map((item) => (
                       <li key={item.href}>

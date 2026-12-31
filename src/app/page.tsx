@@ -2,6 +2,7 @@ import Cta from "@/components/Cta";
 import Hero from "@/components/Hero";
 import Partners from "@/components/Partners";
 import Approach from "@/components/home/Approach";
+import SolarBand from "@/components/home/SolarBand";
 import FeaturedProject from "@/components/home/FeaturedProject";
 import InsightsTeaser from "@/components/home/InsightsTeaser";
 import Philosophy from "@/components/home/Philosophy";
@@ -17,6 +18,7 @@ export default function Home() {
       <SolutionsGrid />
       <Philosophy />
       <Approach />
+      <SolarBand />
       <Partners />
       <InsightsTeaser />
       <Cta />

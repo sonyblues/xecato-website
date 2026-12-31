@@ -3,16 +3,20 @@ import Link from "next/link";
 import Cta from "@/components/Cta";
 import Reveal, { Rule } from "@/components/Reveal";
 import { PageHeader } from "@/components/Section";
+import { solar } from "@/content/solar";
 import { solutions } from "@/content/solutions";
 
 export const metadata: Metadata = {
   title: "Lighting FAQ",
-  description: "Answers to the questions we are asked most about architectural, façade, landscape, solar and smart lighting in the UAE: standards, approvals, costs, lead times and maintenance.",
+  description: "Answers to the questions we are asked most about architectural, façade, landscape and smart lighting and solar energy systems in the UAE: standards, approvals, costs, lead times and maintenance.",
   alternates: { canonical: "/faq" },
 };
 
 export default function FaqPage() {
-  const groups = solutions.map((s) => ({ title: s.title, slug: s.slug, faqs: s.faqs }));
+  const groups = [
+    ...solutions.map((s) => ({ title: s.title, slug: s.slug, href: `/solutions/${s.slug}`, faqs: s.faqs })),
+    ...solar.map((s) => ({ title: s.title, slug: s.slug, href: `/solar/${s.slug}`, faqs: s.faqs })),
+  ];
   const schema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -28,7 +32,7 @@ export default function FaqPage() {
             <Rule />
             <div className="grid gap-6 py-12 md:grid-cols-12 md:py-14">
               <Reveal className="md:col-span-4">
-                <Link href={`/solutions/${g.slug}`} className="font-display text-xl font-600 text-fg transition-colors duration-500 hover:text-accent md:text-2xl">{g.title}</Link>
+                <Link href={g.href} className="font-display text-xl font-600 text-fg transition-colors duration-500 hover:text-accent md:text-2xl">{g.title}</Link>
               </Reveal>
               <dl className="md:col-span-8">
                 {g.faqs.map((f, i) => (

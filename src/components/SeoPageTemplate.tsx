@@ -4,6 +4,7 @@ import Cta from "./Cta";
 import Reveal, { LightReveal, Rule } from "./Reveal";
 import { ArrowLink, PageHeader } from "./Section";
 import { sectorBySlug } from "@/content/sectors";
+import { solarBySlug } from "@/content/solar";
 import { solutionBySlug } from "@/content/solutions";
 import type { SeoPage } from "@/content/types";
 
@@ -19,9 +20,10 @@ export default function SeoPageTemplate({
 }: {
   page: SeoPage;
   crumbs: Crumb[];
-  kind: "solution" | "sector" | "location";
+  kind: "solution" | "sector" | "location" | "solar";
 }) {
-  const related = (page.related ?? []).map(solutionBySlug).filter((s): s is SeoPage => !!s);
+  const relatedBase = kind === "solar" ? "/solar" : "/solutions";
+  const related = (page.related ?? []).map(kind === "solar" ? solarBySlug : solutionBySlug).filter((s): s is SeoPage => !!s);
   const sectors = (page.sectors ?? []).map(sectorBySlug).filter((s): s is SeoPage => !!s);
   const url = `${SITE_URL}${crumbs[crumbs.length - 1].href}`;
 
@@ -45,7 +47,7 @@ export default function SeoPageTemplate({
         acceptedAnswer: { "@type": "Answer", text: f.a },
       })),
     },
-    kind === "solution"
+    kind === "solution" || kind === "solar"
       ? {
           "@context": "https://schema.org",
           "@type": "Service",
@@ -145,7 +147,7 @@ export default function SeoPageTemplate({
                   <ul className="mt-5 grid gap-2.5">
                     {related.map((r) => (
                       <li key={r.slug}>
-                        <Link href={`/solutions/${r.slug}`} className="font-display text-base text-fg-muted transition-colors duration-500 hover:text-accent">
+                        <Link href={`${relatedBase}/${r.slug}`} className="font-display text-base text-fg-muted transition-colors duration-500 hover:text-accent">
                           {r.title}
                         </Link>
                       </li>

@@ -8,6 +8,7 @@ export const site = {
 
   nav: [
     { href: "/solutions", label: "Solutions" },
+    { href: "/solar", label: "Solar" },
     { href: "/sectors", label: "Sectors" },
     { href: "/projects", label: "Projects" },
     { href: "/insights", label: "Insights" },

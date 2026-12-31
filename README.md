@@ -8,7 +8,9 @@ Built with Next.js 16, React 19, Tailwind CSS 4 and Framer Motion.
 | Route        | Content                                                      |
 | ------------ | ------------------------------------------------------------ |
 | `/`          | Hero, three disciplines, selected projects, numbers, partners |
-| `/solutions` | All eleven lighting solutions                                 |
+| `/solutions` | Thirty-two lighting solutions, one page each (`/solutions/[slug]`) |
+| `/solar`     | Solar & Renewable Energy division: eleven solutions (`/solar/[slug]`), methodology, profile download |
+| `/sectors`, `/locations`, `/insights`, `/faq` | Sector, city, article and FAQ pages |
 | `/projects`  | Project grid with category filters                            |
 | `/about`     | Company profile, process, numbers, partners, clients          |
 | `/contact`   | Enquiry form, office address, phone, email, WhatsApp          |

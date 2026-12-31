@@ -11,7 +11,7 @@ export default function OrganizationSchema() {
     url: SITE_URL,
     logo: `${SITE_URL}/brand/logo-light.png`,
     image: `${SITE_URL}/images/hero.jpg`,
-    description: "Architectural, façade and landscape lighting design, supply and installation across the UAE and GCC.",
+    description: "Architectural, façade and landscape lighting, plus solar and renewable energy systems: design, supply and installation across the UAE and GCC.",
     telephone: contact.phone.value,
     email: contact.email.value,
     address: {

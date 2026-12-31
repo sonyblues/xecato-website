@@ -2,6 +2,7 @@ import Image from "next/image";
 import Reveal, { LightReveal, Rule } from "./Reveal";
 import { ArrowLink } from "./Section";
 import { site } from "@/content/site";
+import { solarOverview } from "@/content/solar";
 
 export default function About() {
   const { about } = site;
@@ -25,6 +26,10 @@ export default function About() {
           <Reveal delay={0.4} className="mt-12">
             <ArrowLink href={about.brochure.href}>{about.brochure.label}</ArrowLink>
             <p className="mt-3 text-xs text-fg-faint">{about.brochure.note}</p>
+          </Reveal>
+          <Reveal delay={0.5} className="mt-8">
+            <ArrowLink href={solarOverview.brochure.href}>{solarOverview.brochure.label}</ArrowLink>
+            <p className="mt-3 text-xs text-fg-faint">{solarOverview.brochure.note}</p>
           </Reveal>
         </div>
         <LightReveal delay={0.2} className="relative aspect-[4/5] overflow-hidden bg-bg-elevated md:col-span-4 md:col-start-9">
